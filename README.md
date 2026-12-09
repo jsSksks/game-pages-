@@ -1,0 +1,2 @@
+# game-pages-
+GAME PAGE EST UN SITE AVEC L’ACTU DES JEUX VIDÉO 
