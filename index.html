@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <meta name="description" content="GAME PAGE — découvre, recherche et ajoute tes jeux vidéo préférés à tes favoris.">
+  <title>GAME PAGE — Découvre ton prochain jeu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="GAME PAGE, accueil"><span class="brand-mark">G</span><span>GAME<span class="brand-light"> PAGE</span></span></a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a class="nav-link active" href="#home">Accueil</a>
+        <a class="nav-link" href="#discover">Découvrir</a>
+        <a class="nav-link" href="#news">Actualités</a>
+        <a class="nav-link" href="#favorites">Favoris <span id="favorite-count" class="count">0</span></a>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> TON UNIVERS GAMING</div>
+          <h1>TROUVE TON<br><span>PROCHAIN JEU.</span></h1>
+          <p>Explore une sélection de jeux, découvre les nouveautés et garde tes incontournables au même endroit.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#discover">Explorer les jeux <span>↗</span></a>
+            <a class="button button-quiet" href="#news">Voir les actualités</a>
+          </div>
+          <div class="hero-meta"><span>✦ Sélection gaming</span><span>✦ Tous styles</span><span>✦ Favoris personnels</span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration abstraite gaming">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-core"><span>PLAY</span><b>GAME<br>PAGE</b><small>DISCOVER • PLAY • REPEAT</small></div>
+          <span class="art-cross cross-one">＋</span><span class="art-cross cross-two">✦</span>
+          <span class="art-label">YOUR NEXT<br>ADVENTURE</span>
+        </div>
+      </section>
+
+      <section class="stats-row" aria-label="Présentation du site">
+        <div><strong>01</strong><span>Découvre</span></div><div><strong>02</strong><span>Compare</span></div><div><strong>03</strong><span>Ajoute en favoris</span></div>
+        <div class="stats-note">LE GAMING, À TA FAÇON.</div>
+      </section>
+
+      <section class="section" id="discover">
+        <div class="section-heading">
+          <div><div class="eyebrow">BIBLIOTHÈQUE</div><h2>Explore les jeux<span class="dot">.</span></h2></div>
+          <span class="section-caption" id="results-label">Une sélection pour commencer</span>
+        </div>
+        <div class="toolbar">
+          <label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Rechercher un jeu..." autocomplete="off"></label>
+          <div class="filters" id="filters" aria-label="Filtrer par genre">
+            <button class="filter-chip selected" data-filter="Tous">Tous</button>
+            <button class="filter-chip" data-filter="Action">Action</button>
+            <button class="filter-chip" data-filter="Aventure">Aventure</button>
+            <button class="filter-chip" data-filter="RPG">RPG</button>
+            <button class="filter-chip" data-filter="FPS">FPS</button>
+          </div>
+        </div>
+        <div class="game-grid" id="game-grid" aria-live="polite"></div>
+        <div class="empty-state hidden" id="empty-state">Aucun jeu trouvé. Essaie une autre recherche.</div>
+      </section>
+
+      <section class="favorites-band" id="favorites">
+        <div><div class="eyebrow">TA COLLECTION</div><h2>TES FAVORIS<span class="dot">.</span></h2><p>Les jeux que tu veux garder sous la main.</p></div>
+        <a class="button button-outline" href="#discover">Ajouter des jeux <span>＋</span></a>
+      </section>
+      <div class="favorite-grid game-grid" id="favorite-grid"></div>
+      <div class="empty-favorites" id="empty-favorites">Tu n'as pas encore de favoris. Utilise le ♡ sur une fiche de jeu pour l'ajouter ici.</div>
+
+      <section class="section news-section" id="news">
+        <div class="section-heading"><div><div class="eyebrow">LE BRIEF</div><h2>À la une<span class="dot">.</span></h2></div><span class="section-caption">Le coin actualités</span></div>
+        <div class="news-grid">
+          <article class="news-card news-feature"><div class="news-visual visual-purple"><span>GAMING<br>NEWS</span><b>01</b></div><div class="news-body"><span class="news-tag">GUIDE</span><h3>Comment choisir ton prochain jeu ?</h3><p>Commence par le genre, le rythme et l'expérience que tu recherches. Le meilleur jeu est celui qui te donne envie de jouer.</p></div></article>
+          <article class="news-card"><div class="news-visual visual-blue"><span>DISCOVER<br>MORE</span><b>02</b></div><div class="news-body"><span class="news-tag">DÉCOUVERTE</span><h3>Explore de nouveaux univers</h3><p>Action, aventure, RPG ou FPS : varie les styles et trouve tes prochaines pépites.</p></div></article>
+          <article class="news-card"><div class="news-visual visual-orange"><span>PLAY<br>SMART</span><b>03</b></div><div class="news-body"><span class="news-tag">ASTUCE</span><h3>Construis ta bibliothèque</h3><p>Ajoute tes jeux favoris pour retrouver rapidement ceux qui t'intéressent.</p></div></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">G</span><span>GAME<span class="brand-light"> PAGE</span></span></a><span>Un espace pour les passionnés de jeux vidéo.</span><span>© <span id="year"></span> GAME PAGE</span></footer>
+  </div>
+
+  <dialog id="game-dialog" class="game-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="Fermer">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
